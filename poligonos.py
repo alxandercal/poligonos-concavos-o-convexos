@@ -23,7 +23,7 @@ def cuadrado():
     return 0
 def pentagono():
     os.system('cls')
-    vertices = [(2, 0), (3.9, 1.4), (3.2, 3.6), (0.8, 3.6), (0.1, 1.4)]
+    vertices = [(2, 0), (3.9, 1.4), (2, 2), (0.8, 3.6), (0.1, 1.4)]
     print(f"El pentagono  es convexo: {es_convexo(vertices)}")
     poligono = Polygon(vertices)
     PD = [(2, 1), (1.5, 2.5), (2.5, 3)]
@@ -91,8 +91,8 @@ def graficar_poligono_y_puntos(vertices, puntos_dentro, puntos_fuera, titulo="Po
     plt.show()
 
 def main():
-    cuadrado()
-    pentagono()
-    boomerang()
-    estrella()
+  #cuadrado()
+  pentagono()
+  #boomerang()
+  #estrella()
 main()
